@@ -11,15 +11,16 @@ npm install
 npm run dev
 ```
 
-Open [http://127.0.0.1:38473](http://127.0.0.1:38473).
+Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
 npm test
 npm run lint
 npm run build
+npm start
 ```
 
-`npm run build` writes a static site to `out/`. The service worker and manifest are part of that build, so install and offline use the hosted HTTPS site or the production files.
+`npm run build` is a standard Next.js build. `npm start` serves it on port 3000. Vercel detects Next.js and needs no extra settings: install with `npm install`, build with `next build`, and leave the output directory and port on the defaults. The service worker and manifest ship with the app, so install and offline use the hosted HTTPS site.
 
 ## What you can do
 
